@@ -3,7 +3,7 @@
 ## Overview
 This project analyses accessibility to childcare centres across the Mornington Peninsula, Victoria, Australia. Using a 2km service-area buffer around childcare locations, the analysis estimates what proportion of the local population lives within accessible distance of a childcare centre — and highlights areas that may be underserved.
 
-**Key result: approximately 28.1% of the Mornington Peninsula's population lives within 2km of a childcare centre.**
+**Key result: Based on OpenStreetMap data, approximately 28.1% of the Mornington Peninsula's population lives within 2km of a mapped childcare centre.**
 
 ## Data Sources
 - **SA1 (Statistical Area Level 1) boundaries** — Australian Bureau of Statistics (ABS), 2021 ASGS
@@ -24,14 +24,14 @@ This project analyses accessibility to childcare centres across the Mornington P
 8. Summed the estimated population within the buffer and compared it to the total study area population to calculate the overall coverage percentage
 
 ## Results
-- 28.1% of the Mornington Peninsula's population lives within 2km of a childcare centre
-- Coverage is concentrated in the northern part of the peninsula (more densely populated, closer to Melbourne)
-- The southern part of the peninsula (a more seasonal/holiday-home area with lower permanent population) shows minimal childcare coverage
+- Based on OpenStreetMap data, approximately 28.1% of the Mornington Peninsula's population lives within 2km of a mapped childcare centre.
+- Coverage is based only on childcare centres recorded in OpenStreetMap, and is likely underestimated, especially in the southern Peninsula.
 
 ## Limitations
 - Childcare locations are sourced from OpenStreetMap, a crowd-sourced dataset that may not capture all facilities — particularly in less densely mapped or rural areas
 - Population is assumed to be evenly distributed within each SA1, which is an approximation; actual population density can vary within a single SA1
 - The 2km buffer is a straight-line (Euclidean) distance and does not account for actual road networks or travel time
+- Several known centres, including some around Rosebud, are missing from the dataset.
 
 ## Tools
 QGIS 3.44, QuickOSM plugin
